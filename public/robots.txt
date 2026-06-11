@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: http://xn--80aeiaoanaxb4bo4b.com.ua/sitemap.xml
